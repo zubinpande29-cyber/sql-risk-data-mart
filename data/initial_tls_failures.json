@@ -1,0 +1,144 @@
+{
+  "sources": [
+    {
+      "ticker": "SPY",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:39.369401+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "QQQ",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:40.024111+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "IWM",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:40.474339+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "DIA",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/DIA?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:40.968251+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "TLT",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/TLT?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:41.489922+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "GLD",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/GLD?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:42.012843+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "AAPL",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/AAPL?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:42.536908+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "MSFT",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:43.058937+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "AMZN",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/AMZN?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:43.587291+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "GOOGL",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:44.110206+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "META",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/META?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:44.619993+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "NVDA",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:45.162048+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "JPM",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/JPM?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:45.685322+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "XOM",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/XOM?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:46.204285+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "JNJ",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/JNJ?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:47.732352+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "V",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/V?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:48.257494+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "PG",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/PG?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:48.781333+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "UNH",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/UNH?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:49.335105+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "HD",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/HD?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:49.875981+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "ticker": "COST",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/COST?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:40:50.399657+00:00",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    }
+  ]
+}

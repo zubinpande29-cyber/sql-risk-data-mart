@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-12-20",
+  "data_source": "Yahoo Finance adjusted closes; synthetic trades and positions",
+  "dropped_tickers": {},
+  "seed": 20261220,
+  "sessions": 250,
+  "start_date": "2025-01-02",
+  "end_date": "2025-12-31",
+  "desks": 3,
+  "instruments": 20,
+  "tables": 5,
+  "report_queries": 5,
+  "table_rows": {
+    "desks": 3,
+    "instruments": 20,
+    "prices": 5000,
+    "trades": 7500,
+    "positions": 15000
+  },
+  "checks_passed": 24754,
+  "position_breaks": 0,
+  "total_net_pnl_usd": 768160.97,
+  "final_gross_exposure_usd": 22762879.73,
+  "final_net_exposure_usd": 1029396.93,
+  "top_n": 3,
+  "final_top_n_gross_weights": {
+    "Equity": 0.534962,
+    "Macro": 0.490056,
+    "RelativeValue": 0.323459
+  },
+  "query_runtime_ms": {
+    "01_daily_pnl": 40.247,
+    "02_desk_exposure": 5.718,
+    "03_top_concentration": 26.141,
+    "04_rolling_pnl": 42.677,
+    "05_position_reconciliation": 25.913
+  },
+  "total_query_runtime_ms": 140.696,
+  "build_report_verify_seconds": 0.248716
+}
