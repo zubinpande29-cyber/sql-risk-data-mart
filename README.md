@@ -1,5 +1,44 @@
 # SQL Risk Data Mart and Daily Position Reports
 
+A SQLite risk data mart with SQL reports for daily P&L, exposure, concentration, rolling P&L and position reconciliation across three trading desks, checked against an independent Python ledger.
+
+**Data:** REAL: Yahoo Finance daily adjusted closing prices for 20 US stocks and ETFs (2025-01-02 to 2025-12-31). SYNTHETIC: all trades, positions and fees, generated with a fixed seed starting from zero inventory.
+
+## Results
+
+From `reports/metrics.json` (USD):
+
+| Metric | Value |
+|---|---:|
+| Sessions / desks / instruments | 250 / 3 / 20 |
+| Synthetic trades / position rows | 7,500 / 15,000 |
+| Independent ledger checks passed | 24,754 |
+| Position reconciliation breaks | 0 |
+| Total net P&L (simulated) | 768,160.97 |
+| Final gross exposure | 22,762,879.73 |
+| Final net exposure | 1,029,396.93 |
+| Build, report and verify time (varies by machine) | 0.25 s |
+
+![Cumulative P&L and gross exposure by desk](outputs/desk_pnl_exposure.png)
+
+## How to run
+
+Python standard library only for the mart; `make_chart.py` also needs matplotlib. From this directory:
+
+```sh
+python3 run.py          # offline: builds the database, runs SQL reports, verifies
+python3 make_chart.py   # redraws outputs/desk_pnl_exposure.png from reports/*.csv
+```
+
+## Limits
+
+- Prices are real but trades and positions are simulated, so the P&L demonstrates SQL and accounting correctness, not trading performance.
+- Adjusted closes embed corporate-action effects; simulated executions near them are not historical executable prices.
+- No intraday data, separate dividend cash flows, split quantity adjustments, funding, FX, margin or tax-lot accounting.
+- Concentration is by absolute market value within a desk; it is not a factor risk measure. The chart shows P&L and exposure, not VaR.
+
+## Details
+
 SQLite risk reporting using real Yahoo Finance daily adjusted closing prices and fixed-seed synthetic trades and positions. Python standard library only; the separate downloader uses system curl with certificate verification. Nothing is installed.
 
 Reproduce fully offline from this directory:
@@ -28,4 +67,4 @@ The calendar comes from saved SPY observations within the target calendar year. 
 
 Daily P&L is change in marked inventory plus trading cash flow less fees. An independent Python cash ledger verifies every desk/session, exposures, inventory, concentration and rolling P&L. Reconciliation must also detect an injected inventory defect, rolled back before saving.
 
-Prices are adjusted closes, with corporate-action effects embedded. Simulated executions near these marks are not historical executable prices, and quantities represent adjusted units. There are no intraday observations, separate dividend cash flows, split quantity adjustments, funding, FX, margin or tax-lot accounting. Results demonstrate accounting and SQL, not investment performance. See generated notes for the exact run metrics. External trackers and resumes are outside this task's write scope.
+Prices are adjusted closes, with corporate-action effects embedded. Simulated executions near these marks are not historical executable prices, and quantities represent adjusted units. There are no intraday observations, separate dividend cash flows, split quantity adjustments, funding, FX, margin or tax-lot accounting. Results demonstrate accounting and SQL, not investment performance. See generated notes for the exact run metrics.
